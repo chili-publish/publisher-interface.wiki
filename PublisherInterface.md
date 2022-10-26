@@ -1,4 +1,4 @@
-[@chili-publish/publisher-interface](../README.md) / [Exports](../modules.md) / PublisherInterface
+[@chili-publish/publisher-interface](Home.md) / PublisherInterface
 
 # Class: PublisherInterface
 
@@ -59,7 +59,7 @@
 
 ### \_editorObject
 
-• `Private` **\_editorObject**: ``null`` \| [`EditorObjectAlias`](../modules.md#editorobjectalias) = `null`
+• `Private` **\_editorObject**: ``null`` \| [`EditorObjectAlias`](API-Docs.md#editorobjectalias) = `null`
 
 #### Defined in
 
@@ -89,13 +89,13 @@ ___
 
 ### editorObject
 
-• `get` **editorObject**(): [`EditorObjectAlias`](../modules.md#editorobjectalias)
+• `get` **editorObject**(): [`EditorObjectAlias`](API-Docs.md#editorobjectalias)
 
 Returns an alias for editorObject with similarly named functions. This is to help with backwards compatibility, but these functions still return a Promise.
 
 #### Returns
 
-[`EditorObjectAlias`](../modules.md#editorobjectalias)
+[`EditorObjectAlias`](API-Docs.md#editorobjectalias)
 
 #### Defined in
 
@@ -657,7 +657,7 @@ The build method will wait for a connection to the other side of iframe. Must be
 | Name | Type |
 | :------ | :------ |
 | `iframe` | `HTMLIFrameElement` |
-| `options` | [`buildOptions`](../modules.md#buildoptions) |
+| `options` | [`buildOptions`](API-Docs.md#buildoptions) |
 
 #### Returns
 
