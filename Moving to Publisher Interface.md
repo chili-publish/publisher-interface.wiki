@@ -13,6 +13,10 @@ When moving to Publisher Interface, the areas of concern are:
 
 <br/>
 
+Note: If you are not using CHILI publish Online, but an older hosted version of CHILI, there is some special steps you must implement. Please also read [Self Hosted](#self-hosted).
+
+<br/>
+
 ## Handling `PublisherInterface` API returns Promises
 This is by far going to be the most difficult change for some integrations.
 
@@ -268,3 +272,16 @@ The function `OnGetApiKey()` was called by the Publisher editor on load if the A
 The inspiration for `OnGetApiKey()` was to hide the API key through obscurity. However, I would argue that this design was ill fated, and thus not included in Publisher Interface.
 
 The `OnGetApiKey()` function really did nothing to hide the API key, as the key was easily visible in the network tab as well as in an integrations JavaScript. A better option would be practice safe API key creation, and to always generate a key with the minimum number of permissions.
+
+<br/>
+
+## Self Hosted
+If you are using CHILI publish Online, then there is no concerns. If you are on an older self hosted CHILI publish, then you will need two things:
+* Be on the latest version of CHILI 6
+* Set the below environment variable and restart your IIS server
+
+```
+ChiliWeb_XssTrackerScript=https://unpkg.com/@chili-publish/publisher-interface@0.3.0/dist/chiliInternalWrapper.min.js
+```
+
+If the environment variable does not work for you, you can install the script manually. See the [onServer README](https://github.com/chili-publish/publisher-interface/blob/main/onServer/README.md)
